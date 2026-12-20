@@ -39,7 +39,7 @@
 <section id="profile" class="page"><p class="muted">YOUR ACCOUNT</p><h1>My Profile</h1><p class="sub">Save your student information and career goal.</p><div class="card" style="max-width:620px"><div class="field"><label>Student ID (demo identifier)</label><input id="studentId" value="student-1"></div><div class="field"><label>Full name</label><input id="studentName" placeholder="Your name"></div><div class="field"><label>Degree / course</label><input id="degree" placeholder="BE Computer Science"></div><div class="field"><label>Email (optional)</label><input id="email" type="email" placeholder="student@example.com"></div><div class="field"><label>Target job role</label><select id="profileRole"></select></div><button class="btn" id="saveProfile">Save profile</button><p class="muted" id="profileMessage"></p></div></section>
 </main></div><div class="toast" id="toast"></div>
 <script>
-const API='https://YOUR-ACTUAL-RENDER-URL.onrender.com/api';
+const API='https://skillmirror-1-3oxu.onrender.com/api';
 let studentId='student-1',roles=[],latest=null;
 const $=id=>document.getElementById(id);
 function notify(s){$('toast').textContent=s;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',2600)}
