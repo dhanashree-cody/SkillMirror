@@ -80,3 +80,4 @@ This is a functional academic prototype, not a production-ready career platform:
 - Uploaded resumes are stored locally in `backend/uploads`.
 - Before public deployment or real student use, add authentication, authorization, file scanning, secure storage, privacy controls, rate limiting, and validated job-role data.
 "# SkillMirror" 
+"# SkillMirror" 
