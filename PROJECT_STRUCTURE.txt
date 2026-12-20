@@ -1,0 +1,15 @@
+SkillMirror_Complete_Project/
+  README.md
+  frontend/
+    index.html
+  backend/
+    run.py
+    requirements.txt
+    .env.example
+    .gitignore
+    app/
+      __init__.py
+      models.py
+      roles.py
+      resume_utils.py
+      routes.py
